@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">AI MaxDev</h1>
 
-<!--
-**AI-Max200/AI-Max200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">AI 开发者</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  业务为纲，价值闭环。<br>
+  场景驱动，效益为尺。
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://ai-max200.github.io/ai-maxdev/">打开 AI MaxDev</a> ·
+  <a href="https://ai-max200.github.io/ai-maxdev-portfolio/">进入个人网站</a>
+</p>
